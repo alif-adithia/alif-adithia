@@ -8,7 +8,7 @@
 
 <!-- ANIMATED TYPING HEADLINE -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Mahasiswa+Teknik+Informatika+%F0%9F%8E%93;Graphic+Designer+%26+Fotografer+%F0%9F%8E%A8;IT+Support+Specialist+%F0%9F%94%A7;Founder+%40+Adithia+Solution+%F0%9F%92%BC;Founder+%40+DithTech+Education+%F0%9F%8E%93" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=800&color=58A6FF&center=true&vCenter=true&width=640&lines=Mahasiswa+Teknik+Informatika+%F0%9F%8E%93;Graphic+Designer+%26+Fotografer+%F0%9F%8E%A8;Branding+%26+Visual+Identity+%F0%9F%8F%B7%EF%B8%8F;Layanan+Percetakan+%26+Supplayer+%F0%9F%96%A8%EF%B8%8F;IT+Support+Specialist+%F0%9F%94%A7;Founder+%40+Adithia+Solution+%F0%9F%92%BC;Founder+%40+DithTech+Education+%F0%9F%8E%93" alt="Typing SVG" />
 </a>
 
 <br><br>
@@ -34,7 +34,7 @@ const alif: Developer = {
   title      : "Mahasiswa Teknik Informatika",
   location   : "Indonesia 🇮🇩",
   brands     : ["Adithia Solution 💼", "DithTech Education 🎓"],
-  focus      : ["Web Development", "Graphic Design", "Photography", "IT Support"],
+  focus      : ["Web Development", "Graphic Design", "Photography", "Branding", "Percetakan", "Supplayer", "IT Support"],
   currently  : "Building creative & technical solutions for real-world needs 🚀",
   funFact    : "Code by day, capture moments by night 📸",
   available  : true   // open for collaboration!
@@ -51,18 +51,38 @@ const alif: Developer = {
 
 <div align="center">
 
-<!-- Languages -->
+<!-- 💻 Languages -->
+**💻 Languages & Programming**
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
 
-<!-- Tools -->
+<br>
+
+<!-- 🎨 Design Tools -->
+**🎨 Design & Creative Tools**
+
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+![Affinity](https://img.shields.io/badge/Affinity-1B72BE?style=flat-square&logo=affinity&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-FF6B35?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyTDIgMjJoMjBMMTIgMnoiLz48L3N2Zz4=&logoColor=white)
+
+<br>
+
+<!-- 🤖 AI & Cloud -->
+**🤖 AI & Cloud Platform**
+
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=flat-square&logo=hostinger&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Adobe PS](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows11&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 </div>
