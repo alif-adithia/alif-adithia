@@ -14,9 +14,9 @@
 <br><br>
 
 <!-- PROFILE VIEWS & FOLLOWERS BADGES -->
-![Profile Views](https://komarev.com/ghpvc/?username=alifadithia&style=flat-square&color=58a6ff&label=Profile+Views)
-![GitHub followers](https://img.shields.io/github/followers/alifadithia?style=flat-square&color=58a6ff&label=Followers)
-![GitHub stars](https://img.shields.io/github/stars/alifadithia?style=flat-square&color=e3b341&label=Total+Stars)
+![Profile Views](https://komarev.com/ghpvc/?username=alif-adithia&style=flat-square&color=58a6ff&label=Profile+Views)
+![GitHub followers](https://img.shields.io/github/followers/alif-adithia?style=flat-square&color=58a6ff&label=Followers)
+![GitHub stars](https://img.shields.io/github/stars/alif-adithia?style=flat-square&color=e3b341&label=Total+Stars)
 
 </div>
 
@@ -120,14 +120,14 @@ const alif: Developer = {
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=alifadithia&show_icons=true&theme=tokyo-night&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&ring_color=1f6feb" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alifadithia&layout=compact&theme=tokyo-night&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=alif-adithia&show_icons=true&theme=tokyo-night&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&ring_color=1f6feb" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alif-adithia&layout=compact&theme=tokyo-night&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e" />
 
 </div>
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=alifadithia&theme=tokyo-night&hide_border=true&background=0d1117&stroke=1f6feb&ring=58a6ff&fire=ff6b6b&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&currStreakNum=58a6ff&sideNums=58a6ff)
+![GitHub Streak](https://streak-stats.demolab.com?user=alif-adithia&theme=tokyo-night&hide_border=true&background=0d1117&stroke=1f6feb&ring=58a6ff&fire=ff6b6b&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&currStreakNum=58a6ff&sideNums=58a6ff)
 
 </div>
 
@@ -141,7 +141,7 @@ const alif: Developer = {
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=alifadithia&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb&hide_border=true&custom_title=Alif%20Adithia%20Contribution%20Graph)](https://github.com/alifadithia)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=alif-adithia&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb&hide_border=true&custom_title=Alif%20Adithia%20Contribution%20Graph)](https://github.com/alif-adithia)
 
 </div>
 
